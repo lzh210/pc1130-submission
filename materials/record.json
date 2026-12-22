@@ -1,0 +1,115 @@
+{
+  "problem": "PC-1130",
+  "claim": "full solution",
+  "requested_grade": "A",
+  "official_result": null,
+  "contribution_grade": null,
+  "contributors": [
+    {
+      "name": "Zih-Heng Liang",
+      "affiliation": "Peking University",
+      "role": "solver"
+    },
+    {
+      "name": "Yiheng Fan",
+      "affiliation": "Peking University",
+      "role": "solver"
+    }
+  ],
+  "repository": "https://github.com/lzh210/fermionic-stability",
+  "proof_commit": "d5998bff926a5b1699957d0890698728ab9c7822",
+  "proof_release": "v1.1.1",
+  "task_revision": "c8eaa2a1b604f4106a012d66f660644cbb6a8568",
+  "task_tree": "76792591cc6dfc4cc7b65af48f6a9904a9e8f46e",
+  "recipe": "prepare_submission.py",
+  "pinned_generator": "pc1130/prepare.py",
+  "checker_sha256": "6d3f6b06c2f5f512f67eb0608f3c4be72e510e5cd9789aa38db96e57c721db23",
+  "private_reconstruction": {
+    "approved": true,
+    "input_included": false,
+    "authorized_challenge_sha256": "4229da59f931f954e1d5a37b3cbd7eab5cbbbc62fa3f06df592639f81769d909",
+    "sole_file": "Solution.lean",
+    "bytes": 1012974,
+    "sha256": "21583f35d0c86178ddbbb7d522e8763228d0998e155d1d393f12283032a4f0ba"
+  },
+  "local_observations": [
+    {
+      "mode": "registered_extended",
+      "status": "pass",
+      "limit_seconds": 86400,
+      "wall_seconds": 21031.37,
+      "stdout": "check_output.txt",
+      "stdout_sha256": "ac11dcc8301a5c2746be684c7dd6503944ccc1d9b02b0cf657739234ad0fa802",
+      "verdict": {
+        "valid": true,
+        "level": "A",
+        "milestone": "L4",
+        "score": 1,
+        "message": "accepted 1/1: ['stability_of_fermi_mixture']; time all:21031s"
+      }
+    },
+    {
+      "mode": "registered_default",
+      "status": "timeout",
+      "limit_seconds": 1800,
+      "wall_seconds": 1800.52,
+      "stdout": "check_output.default-1800.txt",
+      "stdout_sha256": "ee31192f3ea6f111e7bb5a77273829de1922d08ae6370452396f9fc8752e6897",
+      "verdict": {
+        "valid": false,
+        "level": null,
+        "milestone": null,
+        "score": null,
+        "message": "accepted 0/1: []; time all:1800s; rejected ['stability_of_fermi_mixture']; first rejection [stability_of_fermi_mixture]: timeout"
+      }
+    },
+    {
+      "mode": "packaged_wrapper",
+      "status": "timeout",
+      "limit_seconds": 420,
+      "wall_seconds": 420.26,
+      "stdout": "check_output.wrapper-420.txt",
+      "stdout_sha256": "a6ee38d350d95f9329ef6b30a71d65f7d7156a0be5acaa834dfe9d55a609162c",
+      "verdict": null
+    }
+  ],
+  "organizer_rerun": {
+    "status": "agreed, outcome pending",
+    "budget_seconds": 43200,
+    "unmodified_registered_checker": true
+  },
+  "trace": {
+    "index": "trace/README.md",
+    "scope": "trace/REDACTION.md",
+    "sessions": 1,
+    "session": "S02",
+    "turns": 2,
+    "events": 15220,
+    "first_event": "S02-E00001",
+    "last_event": "S02-E15220",
+    "start_utc": "2026-12-16T14:16:30.228Z",
+    "end_utc": "2026-12-17T11:38:16.241Z",
+    "start_beijing": "2026-12-16T22:16:30.228+08:00",
+    "end_beijing": "2026-12-17T19:38:16.241+08:00",
+    "time_zone": "Asia/Shanghai",
+    "active_ms": 76377202,
+    "through_release": "v1.0.0",
+    "release_commit": "491af594b721ffba63fe45f33a5d164229caa956",
+    "release_url": "https://github.com/lzh210/fermionic-stability/releases/tag/v1.0.0",
+    "published_utc": "2026-12-17T11:37:42Z",
+    "published_beijing": "2026-12-17T19:37:42+08:00",
+    "end_reason": "Confirmation of the v1.0.0 release and checks on the published files.",
+    "covers_registered_checker_run": false,
+    "jsonl_sha256": "71cc7d653880877bfcc892252c784109d859f937fdb6aba27754087da68bff3c",
+    "turn_range": [
+      1,
+      2
+    ]
+  },
+  "references": [
+    "https://github.com/OpenRSI-Foundation/physics-commons/issues/765",
+    "https://github.com/OpenRSI-Foundation/physics-commons/issues/792",
+    "https://github.com/OpenRSI-Foundation/physics-commons/issues/2099",
+    "https://github.com/OpenRSI-Foundation/physics-commons/issues/2657"
+  ]
+}

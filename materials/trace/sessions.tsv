@@ -1,0 +1,2 @@
+session	first_utc	last_utc	events	turns	user	assistant	calls	output_events	commands	failed_commands	files
+S02	2026-12-16T14:16:30.228Z	2026-12-17T11:38:16.241Z	15220	2	9	497	4373	4408	5538	586	4
